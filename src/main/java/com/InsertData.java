@@ -17,7 +17,6 @@ public class InsertData {
         String name=sc.next();
         String email= sc.next();
         Double mark=sc.nextDouble();
-        System.out.println("Enter the ids: "+id);
         System.out.println("Enter the name: "+name);
         System.out.println("Enter the email: "+email);
         System.out.println("Enter the mark: "+mark);
